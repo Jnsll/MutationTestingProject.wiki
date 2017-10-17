@@ -16,7 +16,7 @@ Maven Plugin
 Jenkins 
 travis 
 
-## Mutation operators
+## Mutation operators
 
 * Replace the boolean expression of a conditional instruction by false and, in a second moment by true.
 * Remove all instructions in the body of a void method.
