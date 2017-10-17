@@ -1,6 +1,3 @@
-# Welcome to the MutationTestingProject wiki!
-
-
 ## Link 
 
 http://pitest.org/
