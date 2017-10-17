@@ -11,11 +11,10 @@ Dupliquer -> Changer -> compiler -> faire les tests -> Report
 
 ## Javassist
 
-## 
+## TODO
 Maven Plugin
 Jenkins 
 travis 
-
 
 ## Mutation operators
 
