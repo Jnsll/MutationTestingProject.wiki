@@ -22,11 +22,14 @@ Maven Plugin
 
 - [ ] Replace the boolean expression of a conditional instruction by false and, in a second moment by true.
 - [ ] Remove all instructions in the body of a void method.
-- [ ] Replace the body of a boolean method by a single return true (or return false) instruction.
+- [x] Replace the body of a boolean method by a single return true (or return false) instruction.
 - [ ] Perform the following operator substitution in the context of arithmetic expressions
-- [ ] Remove an arbitrary part of a boolean expression. For example: a && !b could become a or !b
+- [x] Remove an arbitrary part of a boolean expression. For example: a && !b could become a or !b
 - [ ] Replace one method call by a predefined value.
-- [ ] Replace the right part of an assignment by a predefined value.
+- [ ] In the presence of an integer constant x, replace it by x+1, x-1, 2*x and x/2
+- [x] Replace a comparison operator by another given
+- [ ] Replace the right part of an assignment by a predefined value
+
 
 
 
