@@ -5,9 +5,9 @@
 https://jboss-javassist.github.io/javassist/tutorial/tutorial2.html
 
 ## Javassist
-Changer le bytecode du projet cible 
-Lancer certains tests depuis le projet Javassist
-Récupérer les résultats
+Changer le bytecode du projet cible   
+Lancer certains tests depuis le projet Javassist   
+Récupérer les résultats   
 
 ## TODO
 Maven Plugin
