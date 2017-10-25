@@ -1,14 +1,13 @@
 ## Link
 * http://pitest.org/
 * https://github.com/Software-Testing/Project-2017-2018
-
-## Spoon
-
-Dupliquer -> Changer -> compiler -> faire les tests -> Report
+* 
+https://jboss-javassist.github.io/javassist/tutorial/tutorial2.html
 
 ## Javassist
-
-https://jboss-javassist.github.io/javassist/tutorial/tutorial2.html
+Changer le bytecode du projet cible 
+Lancer certains tests depuis le projet Javassist
+Récupérer les résultats
 
 ## TODO
 Maven Plugin
