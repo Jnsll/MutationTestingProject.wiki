@@ -1,8 +1,7 @@
 ## Link
 * http://pitest.org/
 * https://github.com/Software-Testing/Project-2017-2018
-* 
-https://jboss-javassist.github.io/javassist/tutorial/tutorial2.html
+* https://jboss-javassist.github.io/javassist/tutorial/tutorial2.html
 
 ## Javassist
 Changer le bytecode du projet cible   
