@@ -12,7 +12,8 @@ Lancer certains tests depuis le projet Javassist
 Récupérer les résultats   
 
 ## TODO
-Maven Plugin
+Maven Plugin   
+cobertura    
 
 ## Indus Tools
 
