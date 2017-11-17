@@ -15,5 +15,18 @@ A quel endroit on modif
 Est ce que le test est passé dans notre mutant ?
 
 
+## Séparation des mutants
+On veut lancer les tests sur chaque mutant. 
+Ce que l'on a fait pour faire ça : - création classe mutant
+ >> à compléter
+
+## Test la mutation (modification du code)
+Séance vendredi aprem 17/11
+-> création d'une nouvelle classe Mock 
+...
+ >> à compléter
+
+## Notes
+Notre projet ne fonctionne que avec un projet cible maven (à mettre dans les pré-requis)
 
 
