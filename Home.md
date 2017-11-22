@@ -13,7 +13,7 @@ Récupérer les résultats
 
 ## TODO
 Maven Plugin   
-cobertura    
+cobertura    (http://www.mojohaus.org/cobertura-maven-plugin/)
 
 ## Indus Tools
 
