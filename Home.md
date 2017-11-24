@@ -33,5 +33,10 @@ cobertura    (http://www.mojohaus.org/cobertura-maven-plugin/)
 - [ ] Replace the right part of an assignment by a predefined value
 
 
+# TODO
+- [ ] Improve output
+- [ ] Think about what can be done to improve the user experience
+- [ ] Think of a way to measure if the tests done by the source project are useful
+
 
 
