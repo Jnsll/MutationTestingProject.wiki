@@ -93,8 +93,6 @@ Le problème : lors du parcours de la classe org.apache.commons.math4.stat.infer
 
 sortie de la commande "javap -c KolmogorovSmirnovTest.class > text.txt" : 
 ```
-public double pelzGood(double, int);
-   Code:
       0: iload_3
       1: i2d
       2: invokestatic  #306                // Method org/apache/commons/math4/util/FastMath.sqrt:(D)D
@@ -152,52 +150,52 @@ la sortie générée par notre projet avec le CodeIterator (add our code)
 ```
 0: iload_3
 1: i2d
-2: invokestatic
-5: dstore
+2: invokestatic #53 = Method org.apache.commons.math4.util.FastMath.sqrt((D)D)
+5: dstore 4
 7: dload_1
-8: dload
+8: dload 4
 10: dmul
-11: dstore
+11: dstore 6
 13: dload_1
 14: dload_1
 15: dmul
 16: iload_3
 17: i2d
 18: dmul
-19: dstore
-21: dload
-23: dload
+19: dstore 8
+21: dload 8
+23: dload 8
 25: dmul
-26: dstore
-28: dload
-30: dload
+26: dstore 10
+28: dload 10
+30: dload 8
 32: dmul
-33: dstore
-35: dload
-37: dload
+33: dstore 12
+35: dload 10
+37: dload 10
 39: dmul
-40: dstore
+40: dstore 14
 42: dconst_0
-43: dstore
+43: dstore 16
 45: dconst_0
-46: dstore
+46: dstore 18
 48: dconst_0
-49: dstore
+49: dstore 20
 51: dconst_0
-52: dstore
-54: ldc2_w
-57: ldc2_w
-60: dload
+52: dstore 22
+54: ldc2_w #55 = int 9.869604401089358
+57: ldc2_w #57 = int 8.0
+60: dload 8
 62: dmul
 63: ddiv
-64: dstore
+64: dstore 24
 66: iconst_1
-67: istore
-69: iload
-71: ldc
-73: if_icmpge
+67: istore 26
+69: iload 26
+**71: ldc #59 = int 100000**
+73: if_icmpge 127
 76: iconst_2
-77: iload
+77: iload 26
 79: imul
 ```
 
