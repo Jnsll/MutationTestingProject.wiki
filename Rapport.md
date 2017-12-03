@@ -45,17 +45,17 @@ ici, si x est égale à true, jamais on passera dans y < z. Malgré cela on verr
 *Première Solution :*     
 Insérer directement dans le Bytecode un appel à une fonction qui fait un System.out.println
 
-Fonction : 
+Fonction print : 
 ```
 public void printMutateCoverage();
     Code:
        0: getstatic     #83                 // Field java/lang/System.out:Ljava/io/PrintStream;
-       3: ldc           #85                 // String fr.istic.vv.afe.MathAfe:Add:2:ArithMutator
+       3: ldc           #85                 // String nameClass:nameMethod:index:ArithMutator
        5: invokevirtual #88                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
        8: return
 ```
 
-Appel à la fonction sur une methode compronant un mutant (index 2 : iadd --> isub) :
+Appel à la fonction sur une methode compronant un mutant (index 2 : iadd -> isub) :
 ```     
   public int Add(int, int);
     Code:
@@ -69,7 +69,7 @@ Appel à la fonction sur une methode compronant un mutant (index 2 : iadd --> is
 
 On peut voir qu'à l'index 4 on fait l'appel à la fonction générer printMutateCoverage juste après le mutant isub.     
 *Problème* :    
-l'appel à la fonction modifie la pile. Dans notre exemple, le ireturn retourne ce que renvoie l'appel de fonction  printMutateCoverage.
+l'appel à la fonction modifie la pile. Dans notre exemple, le return retourne ce que renvoie l'appel de fonction  printMutateCoverage.
 
 *Deuxième Solution* :    
 Pour résoudre le problème de la pile dans le cas d'un mutant comparaison, on peut remplacer *valeur operator valeur* par un appel à une fonction renvoyant un boolean. Dans la méthode générer on aura un print et un return de *valeur operator valeur*    
@@ -78,7 +78,7 @@ Exemple :
 ```java
 ...
 if( x || printMutateCoverage(y,z)){
-    return i - j;
+    return i + j;
 }
 
 public boolean printMutateCoverage(int y, int z){
@@ -225,5 +225,5 @@ la sortie après avoir remplacé par la copy
 ```
 
 On constate une différence à l'instruction 71. 
-On se retrouve avec un décalage d'index. Nos mutants ne comporte plus le bon index.
+On se retrouve avec un décalage d'index. Nos mutants après 71 ne comporte plus le bon index.
 Pour résoudre le problème, nous n'appliquons pas la copie lors du retour à la normal. Nous appliquons une deuxième fois le mutant et nous nous retrouvons avec le byte code inchangé.  Cela est uniquement valable pour les mutators qui touchent au byte code. Les mutators Void et Boolean gardent l'ancienne stratégie de remplacement. 
