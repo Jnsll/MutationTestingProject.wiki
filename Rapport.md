@@ -18,17 +18,17 @@ Notre projet comporte 4 mutators :
 | >=     |      > |
 | <        |      <=     | 
 | <=        |     <     | 
+
 ## Etape de la démarche:
 1. build le projet cible
 2. on parcourt le code et on récolte une liste de mutant
-3. Pour chaque mutant, on applique le mutant
-4. Changement du code
-5. Lancement des tests du projet cible
-6. Si il y a des erreurs, le mutant est "killé"
-7. On revient à la normal dans le code
+3. Pour chaque mutant, on applique
+* Changement du code
+* Lancement des tests du projet cible
+* Si il y a des erreurs, le mutant est "kill"
+* On revient à la normal dans le code
+* on passe au prochain mutant
 
-## Notes
-Notre projet ne fonctionne qu'avec un projet cible maven 
 
 ## Mutation Coverage
 
@@ -67,11 +67,11 @@ Appel à la fonction sur une methode compronant un mutant (index 2 : iadd --> is
        7: ireturn
 ```
 
-On peut voir que qu'à l'index 4 on fait l'appel à la fonction générer printMutateCoverage juste après le mutant isub.     
+On peut voir qu'à l'index 4 on fait l'appel à la fonction générer printMutateCoverage juste après le mutant isub.     
 *Problème* :    
 l'appel à la fonction modifie la pile. Dans notre exemple, le ireturn retourne ce que renvoie l'appel de fonction  printMutateCoverage.
 
-*Solution* :    
+*Deuxième Solution* :    
 Pour résoudre le problème de la pile dans le cas d'un mutant comparaison, on peut remplacer *valeur operator valeur* par un appel à une fonction renvoyant un boolean. Dans la méthode générer on aura un print et un return de *valeur operator valeur*    
 
 Exemple : 
