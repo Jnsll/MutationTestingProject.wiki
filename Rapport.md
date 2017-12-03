@@ -92,7 +92,7 @@ le bytecode.
 Le problème : lors du parcours de la classe org.apache.commons.math4.stat.inference.KolmogorovSmirnovTest du projet (https://github.com/apache/commons-math) dans la méthode "pelzGood(double, int)", [comparer la liste des deux bytecodes]
 
 sortie de la commande "javap -c KolmogorovSmirnovTest.class > text.txt" : 
-
+```
 public double pelzGood(double, int);
    Code:
       0: iload_3
@@ -144,21 +144,12 @@ public double pelzGood(double, int);
      77: iconst_2
      78: iload         26
      80: imul
-     81: iconst_1
-     82: isub
-     83: i2d
-     84: dstore        22
-     86: dload         24
-     88: dneg
-     89: dload         22
-     91: dmul
-     92: dload         22
-     94: dmul
+```
      
 VS
 
 la sortie générée par notre projet avec le CodeIterator (add our code)
-
+```
 0: iload_3
 1: i2d
 2: invokestatic
@@ -208,16 +199,6 @@ la sortie générée par notre projet avec le CodeIterator (add our code)
 76: iconst_2
 77: iload
 79: imul
-80: iconst_1
-81: isub
-82: i2d
-83: dstore
-85: dload
-87: dneg
-88: dload
-90: dmul
-91: dload
-93: dmul
-
+```
 
 On constate une différence à l'instruction 71, 
